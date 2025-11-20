@@ -1,0 +1,21 @@
+﻿  11.cpp
+C:\Users\ASUS\Desktop\Prac\11\11.cpp(207,61): warning C4244: аргумент: преобразование "int" в "T", возможна потеря данных
+C:\Users\ASUS\Desktop\Prac\11\11.cpp(207,61): warning C4244:         with
+C:\Users\ASUS\Desktop\Prac\11\11.cpp(207,61): warning C4244:         [
+C:\Users\ASUS\Desktop\Prac\11\11.cpp(207,61): warning C4244:             T=float
+C:\Users\ASUS\Desktop\Prac\11\11.cpp(207,61): warning C4244:         ]
+C:\Users\ASUS\Desktop\Prac\11\11.cpp(207,34): warning C4244: аргумент: преобразование "int" в "T", возможна потеря данных
+C:\Users\ASUS\Desktop\Prac\11\11.cpp(207,34): warning C4244:         with
+C:\Users\ASUS\Desktop\Prac\11\11.cpp(207,34): warning C4244:         [
+C:\Users\ASUS\Desktop\Prac\11\11.cpp(207,34): warning C4244:             T=float
+C:\Users\ASUS\Desktop\Prac\11\11.cpp(207,34): warning C4244:         ]
+C:\Users\ASUS\Desktop\Prac\11\11.cpp(267,20): warning C4244: аргумент: преобразование "float" в "sf::Uint8", возможна потеря данных
+C:\Users\ASUS\Desktop\Prac\11\11.cpp(284,36): warning C4244: аргумент: преобразование "T" в "float", возможна потеря данных
+C:\Users\ASUS\Desktop\Prac\11\11.cpp(284,36): warning C4244:         with
+C:\Users\ASUS\Desktop\Prac\11\11.cpp(284,36): warning C4244:         [
+C:\Users\ASUS\Desktop\Prac\11\11.cpp(284,36): warning C4244:             T=unsigned int
+C:\Users\ASUS\Desktop\Prac\11\11.cpp(284,36): warning C4244:         ]
+C:\Users\ASUS\Desktop\Prac\11\11.cpp(396,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+C:\Users\ASUS\Desktop\Prac\11\11.cpp(491,40): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+C:\Users\ASUS\Desktop\Prac\11\11.cpp(491,33): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+  11.vcxproj -> C:\Users\ASUS\Desktop\Prac\11\x64\Debug\11.exe
